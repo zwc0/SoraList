@@ -1,0 +1,15 @@
+{
+  "background_color":"black",
+  "description":"SoraList",
+  "display":"standalone",
+  "icons":[
+    {
+      "src":"https://raw.githubusercontent.com/mdn/pwa-examples/master/a2hs/icon/fox-icon.png",
+      "sizes":"192x192",
+      "type":"image/png"
+    }
+  ],
+  "name":"SoraList",
+  "short_name":"SoraList",
+  "start_url":"/SoraList/index.html"
+}
